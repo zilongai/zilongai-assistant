@@ -1,11 +1,11 @@
 {
-  "version": "0.3.50",
-  "notes": "修复部分客户打开 Codex 后看不到任何模型：Codex 的模型名单改为随助手版本固定提供（含 GPT-6.2 系列），不再受网络或服务器目录变化影响。更新后等当前任务结束，在助手里重新打开 Codex 接管即可。",
-  "pub_date": "2026-11-19T12:28:49Z",
+  "version": "0.3.52",
+  "notes": "左侧导航栏新增独立「充值」模块，支持一键前往官方卡密店铺购买与输入卡密续费。",
+  "pub_date": "2026-11-28T08:23:03Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUg1QS9mamkxdkdrUE9ibWpQaTdlV21jeGFEOHJuVzNTV2FVK0UyTGY4aFFxcEN0UDMzR1BKWFd4dHB0aU5yaTdRcDVNOEZLZXpvWnRoakRNbmNmVWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDkxMzI5CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41MF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTAKZnBrZ2NrQmR5d041TTQ2dEt0ODlOaGZJNFBTc1VsVDU1eW1tMU80cFM5N0RQQURjVVdSUmI5RGdWMTc4K3psM1p5ZFJmY2dPT0I3dnBnTEZ6OXhVQ0E9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.50/zilongai-assistant_0.3.50_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUNtL1F6eEhxTU51NFhhcndNVFZxdXZOR0N1WEdlRkFHVmJ3UFJYeEFFUzdFVjR3L082YzhJZWxKdk1PZUYwRVZseHBYRk9sTnlURG1KSlFpVzlWaHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU0MTgzCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41Ml9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTIKWjA2R2FCZGErUkNYMW8vVGlpTngvS1RqcnZ1RnZHNDdwNFE0ZkNwQWg4VVFUZ2hGMThtZ0lxOHRWNGRLZ1d4eDNkQTRIWDlqaXJ1MmZNMW1KT2ppQUE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.52/zilongai-assistant_0.3.52_aarch64.app.tar.gz"
     }
   }
 }
