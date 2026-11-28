@@ -1,11 +1,11 @@
 {
-  "version": "0.3.52",
-  "notes": "左侧导航栏新增独立「充值」模块，支持一键前往官方卡密店铺购买与输入卡密续费。",
-  "pub_date": "2026-11-28T08:23:03Z",
+  "version": "0.3.53",
+  "notes": "左侧导航栏「充值」入口样式与其他导航项保持统一。",
+  "pub_date": "2026-11-28T09:21:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUNtL1F6eEhxTU51NFhhcndNVFZxdXZOR0N1WEdlRkFHVmJ3UFJYeEFFUzdFVjR3L082YzhJZWxKdk1PZUYwRVZseHBYRk9sTnlURG1KSlFpVzlWaHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU0MTgzCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41Ml9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTIKWjA2R2FCZGErUkNYMW8vVGlpTngvS1RqcnZ1RnZHNDdwNFE0ZkNwQWg4VVFUZ2hGMThtZ0lxOHRWNGRLZ1d4eDNkQTRIWDlqaXJ1MmZNMW1KT2ppQUE9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.52/zilongai-assistant_0.3.52_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUpxZHdBWStRRDB1OVJselNNMTNJOXo5QWZYSlVDRSs5dlB5WmdrNU01bDQ2NXUyRjM1V1FUS2tiWmNTZVB3TUFyMU90dTU5SmxTMlhKRXhKUTM1VUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU3Njg5CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41M19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTMKanFTeVBWUHVHVUZsKzhqTjc2TGgybWJ5cldUSWlYaGlLK05qY3VXajZDNlNZVlVPVkIwWm9xbTZvRzBUcHZjeTBLZmhXcWxLZThDL3BEL2JQNDZERHc9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.53/zilongai-assistant_0.3.53_aarch64.app.tar.gz"
     }
   }
 }
