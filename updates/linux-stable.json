@@ -1,15 +1,15 @@
 {
-  "version": "0.3.53",
-  "notes": "\u5de6\u4fa7\u5bfc\u822a\u680f\u300c\u5145\u503c\u300d\u5165\u53e3\u6837\u5f0f\u4e0e\u5176\u4ed6\u5bfc\u822a\u9879\u4fdd\u6301\u7edf\u4e00\u3002",
-  "pub_date": "2026-11-28T09:39:34.662783Z",
+  "version": "0.3.54",
+  "notes": "\u65b0\u589e\u96f6\u552e\u5ba2\u6237\u7aef\u9080\u8bf7\u8fd4\u5229\uff08\u5408\u683c\u5145\u503c\u79d2\u5230\u53ef\u7528\u79ef\u5206\u3001\u72ec\u7acb 90 \u5929\u8fd4\u5229\u6876\u3001\u5f00\u6237\u586b\u7801\u4e0e 24 \u5c0f\u65f6\u5185\u8865\u7ed1\uff09\uff1b\u5305\u542b\u4fa7\u680f\u5145\u503c\u5165\u53e3\u4e0e\u4e70\u5361\u8df3\u8f6c\u3002",
+  "pub_date": "2026-11-29T15:41:40.367025Z",
   "platforms": {
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUwzbG9pRytEbTh5R0pPTTR3ZFpVN2lQeTIwc1V3OHV1cGxBVk5DREZ0SkFCVGNkeEpwTnNDeGw5eUcrUC9VWVRBSGV1dENtbkZhMDh6TDZvZW1qUEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU4Nzc0CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41M19hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy41MwpPLzh1USt6ZEsyVGI3Q2pzQlgrNkZRcndNQWJZTlUwUDFmalRuanVkcWRyUStzZFltMVVXTU90WEw2NzBEZlIyRGpYM0p2VXdOcWQ4dlI4R1krTzBDUT09Cg==",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/linux-v0.3.53/zilongai-assistant_0.3.53_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUMvNTA5MEhuOVQ3dEt5SW5Qb2l4Q0dhOWRtMldLV2xYRk45MGw3ZVcvb29RbGU1UU95dS9XM1FheWRWcnkwa3kyWkNuQUk5YjhFMUIxM1ZRQzlhTVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY2ODk5CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41NF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy41NApFdytZaThSNm1vVWtSeDBmemhsUFNiYUFPb1Yydkg1L0F4bXZ3Ni9OVHhNdkVvL0pWbWg4R1IxOXo0NGpzU3FJYzBnNXFKZUQ2ZnQ1NmNXQUVYNDNBQT09Cg==",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/linux-v0.3.54/zilongai-assistant_0.3.54_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUJXUGlBQmRKT0ZqUmV6eE03WXZtQTV1TWNpM2dOWjNnZG9RenRQM0hSKzJFaFpqRWM4NE0yMWFFanM4UDkvSmpHK1NZVUZNVnExYkRjYmZ2Mmc1NndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU4Nzc0CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41M19hbWQ2NC5kZWIJdmVyc2lvbjowLjMuNTMKWjgrRnlTNjNlWFBObHpGamdjNHMva0U3Z0RaQitVYkNjSlkzMm1IUzdXMTEyNDN0QUtvSGxrbitzRGVCNjlmNFlrcFpERlFPaW96VXlDYWZ1bExsQ0E9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/linux-v0.3.53/zilongai-assistant_0.3.53_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUE5QXY3YkFGZXhnaWNqTWg5L1VLWnBHbVFyMUFiVWF5Ykppa1ljSllhZ0wwS3ZkMHVmS04zbEhiVklISXAwK0I3Z0JIRTVYbnc5NkgwZEVYb1RNamdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY2OTAwCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41NF9hbWQ2NC5kZWIJdmVyc2lvbjowLjMuNTQKY0piL0M0bUdzNXZmeC93dGo4S05xY0FsdEhBU3VZS1JrOVJTby9FZC96OXppcEM5QzgxdStZYjFuWFhHd0FKbmVPcmZFRnlaZW8wYmgxVnV6U1g2QXc9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/linux-v0.3.54/zilongai-assistant_0.3.54_amd64.deb"
     }
   }
 }
