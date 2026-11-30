@@ -1,11 +1,11 @@
 {
-  "version": "0.3.54",
-  "notes": "新增零售客户端邀请返利（合格充值秒到可用积分、独立 90 天返利桶、开户填码与 24 小时内补绑）；包含侧栏充值入口与买卡跳转。",
-  "pub_date": "2026-11-29T15:16:01Z",
+  "version": "0.3.55",
+  "notes": "Codex 加速区适配关闭 Fast 模式：只留普通与 UltraFast 两档，优化文案、托盘菜单、体检与诊断显示。",
+  "pub_date": "2026-11-30T04:40:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUoycVZXOHU5QUdUdE1kVWlSQk9lT1RlUWI5Y0VxL2FTRXRFcFA4ZFVLZjFuL0dMVmZjS0UzcU1BRy96OW5kbW1FbFNpdThPaTgrbGxtdzNPdGp2S3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY1MzYxCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41NF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTQKQ1hOSDBVR1FGMEw5a0E5eWtPbUhRZmpQZjBVb3kycWJ6dzQ0NVBBTWp5VzhxUzhwUDU3NUFBZVMzNDJoaXVtcUw3WkduL2V4NVloSGgvaXl3dHZyQWc9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.54/zilongai-assistant_0.3.54_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUwxdjNHWG5QZFpuQjNUa3I3bGdZY3lyMSs4Yyt4Z0libVVmUzUwMnVvU1cxZFJIMkx5RzdtQkNKaE1paWpqai91anNLbEFzVlJTZGxFZ2wxQXhoNUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDEzNjQ1CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41NV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTUKb1I0d0xxcjdCZXd0dHBrb1o3MTBnYm9HRFNxU25jb05nZG5EZlFTWVZBVU1vZTgwTXNXdTNhVnB6STNzemswL1JrcUYzbzdXbHZLMmhOcVVyV25hQkE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.55/zilongai-assistant_0.3.55_aarch64.app.tar.gz"
     }
   }
 }
