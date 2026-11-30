@@ -1,11 +1,11 @@
 {
-  "version": "0.3.53",
-  "notes": "左侧导航栏「充值」入口样式与其他导航项保持统一。",
-  "pub_date": "2026-11-28T09:21:29Z",
+  "version": "0.3.54",
+  "notes": "新增零售客户端邀请返利（合格充值秒到可用积分、独立 90 天返利桶、开户填码与 24 小时内补绑）；包含侧栏充值入口与买卡跳转。",
+  "pub_date": "2026-11-29T15:16:01Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUpxZHdBWStRRDB1OVJselNNMTNJOXo5QWZYSlVDRSs5dlB5WmdrNU01bDQ2NXUyRjM1V1FUS2tiWmNTZVB3TUFyMU90dTU5SmxTMlhKRXhKUTM1VUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU3Njg5CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41M19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTMKanFTeVBWUHVHVUZsKzhqTjc2TGgybWJ5cldUSWlYaGlLK05qY3VXajZDNlNZVlVPVkIwWm9xbTZvRzBUcHZjeTBLZmhXcWxLZThDL3BEL2JQNDZERHc9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.53/zilongai-assistant_0.3.53_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUoycVZXOHU5QUdUdE1kVWlSQk9lT1RlUWI5Y0VxL2FTRXRFcFA4ZFVLZjFuL0dMVmZjS0UzcU1BRy96OW5kbW1FbFNpdThPaTgrbGxtdzNPdGp2S3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY1MzYxCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41NF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTQKQ1hOSDBVR1FGMEw5a0E5eWtPbUhRZmpQZjBVb3kycWJ6dzQ0NVBBTWp5VzhxUzhwUDU3NUFBZVMzNDJoaXVtcUw3WkduL2V4NVloSGgvaXl3dHZyQWc9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.54/zilongai-assistant_0.3.54_aarch64.app.tar.gz"
     }
   }
 }
