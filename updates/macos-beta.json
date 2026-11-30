@@ -1,11 +1,11 @@
 {
-  "version": "0.3.55",
-  "notes": "Codex 加速区适配关闭 Fast 模式：只留普通与 UltraFast 两档，优化文案、托盘菜单、体检与诊断显示。",
-  "pub_date": "2026-11-30T04:40:45Z",
+  "version": "0.3.56",
+  "notes": "接管与暂停状态持久化（更新或重启后自动恢复，无需重新开启）；应用内更新拆分为后台下载与空闲重启安装两步，下载与等待阶段均可取消，检测到工具正在工作时弹出二次确认防止误触中断任务。",
+  "pub_date": "2026-11-30T07:41:05Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUwxdjNHWG5QZFpuQjNUa3I3bGdZY3lyMSs4Yyt4Z0libVVmUzUwMnVvU1cxZFJIMkx5RzdtQkNKaE1paWpqai91anNLbEFzVlJTZGxFZ2wxQXhoNUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDEzNjQ1CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41NV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTUKb1I0d0xxcjdCZXd0dHBrb1o3MTBnYm9HRFNxU25jb05nZG5EZlFTWVZBVU1vZTgwTXNXdTNhVnB6STNzemswL1JrcUYzbzdXbHZLMmhOcVVyV25hQkE9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.55/zilongai-assistant_0.3.55_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUtIU3M3N053RGNpTmtHbHd1V1VxRHlpZTZpZ0MxU2FuY1grVVhUczIyR0VUc2t5OXhDRFBIcStSaWN3cmgyaFU4bTc5YVNhaXVXYlZKcnpjTW0zTkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI0NDY1CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41Nl9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTYKRVhPZi9OYlVNSFl6bVh6TGt5U3ZmcWNDdGVESS80eXNmSEVSKytqVnI1eUhKczBEZ01OaldsNjMxRWpiaVk4MXdxWUhBSGpvRUdId1hkZUJyb0tpQVE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.56/zilongai-assistant_0.3.56_aarch64.app.tar.gz"
     }
   }
 }
