@@ -1,11 +1,11 @@
 {
-  "version": "0.3.56",
-  "notes": "接管与暂停状态持久化（更新或重启后自动恢复，无需重新开启）；应用内更新拆分为后台下载与空闲重启安装两步，下载与等待阶段均可取消，检测到工具正在工作时弹出二次确认防止误触中断任务。",
-  "pub_date": "2026-11-30T07:41:05Z",
+  "version": "0.3.57",
+  "notes": "新增动态福利线路热更新支持（零售正式账户可在首页切换优惠福利线路，后续上架或下架新福利线路无需重装客户端；下架或到期自动切回常规线路并提醒）；同步优化单账户设备上限超限提示文案。",
+  "pub_date": "2026-12-03T14:31:53Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUtIU3M3N053RGNpTmtHbHd1V1VxRHlpZTZpZ0MxU2FuY1grVVhUczIyR0VUc2t5OXhDRFBIcStSaWN3cmgyaFU4bTc5YVNhaXVXYlZKcnpjTW0zTkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDI0NDY1CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41Nl9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTYKRVhPZi9OYlVNSFl6bVh6TGt5U3ZmcWNDdGVESS80eXNmSEVSKytqVnI1eUhKczBEZ01OaldsNjMxRWpiaVk4MXdxWUhBSGpvRUdId1hkZUJyb0tpQVE9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.56/zilongai-assistant_0.3.56_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUtxK0VKRGdnTkRFeVEyQjZQcC8rc2NuQ29lWEZRY0FhY1NoVWVHY1R6NVRIS0J0d2E0NWd0WWpSV00yOHNZUjExcGRaMjlvSWhzTFJWeVBZUTJ2ZVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4MzEzCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41N19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTcKempLOG5FT0FZK2kwa3lGNGY0MTJwV3pEL2ozVmwrTzhSeExSWXZuNlkrZENnZ0ZldEw5RFU0WVQ5L1RheFNWNm51eTFsNVNKMUNOeFhYeVV4QUZoREE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.57/zilongai-assistant_0.3.57_aarch64.app.tar.gz"
     }
   }
 }
