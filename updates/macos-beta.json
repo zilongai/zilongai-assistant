@@ -1,11 +1,11 @@
 {
-  "version": "0.3.57",
-  "notes": "新增动态福利线路热更新支持（零售正式账户可在首页切换优惠福利线路，后续上架或下架新福利线路无需重装客户端；下架或到期自动切回常规线路并提醒）；同步优化单账户设备上限超限提示文案。",
-  "pub_date": "2026-12-03T14:31:53Z",
+  "version": "0.3.58",
+  "notes": "新增对话图片自动瘦身与出站 Gzip 压缩（多轮看图/改图自动保持清晰度与 Prompt Cache 命中，大幅降低触发 90M 请求上限的概率；可在「设置 → 本机代理」随时开关，生图与改图原件不受影响）；同步为改图上传增加 4K 原分辨率体积保护。",
+  "pub_date": "2026-12-04T13:09:50Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUtxK0VKRGdnTkRFeVEyQjZQcC8rc2NuQ29lWEZRY0FhY1NoVWVHY1R6NVRIS0J0d2E0NWd0WWpSV00yOHNZUjExcGRaMjlvSWhzTFJWeVBZUTJ2ZVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA4MzEzCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41N19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTcKempLOG5FT0FZK2kwa3lGNGY0MTJwV3pEL2ozVmwrTzhSeExSWXZuNlkrZENnZ0ZldEw5RFU0WVQ5L1RheFNWNm51eTFsNVNKMUNOeFhYeVV4QUZoREE9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.57/zilongai-assistant_0.3.57_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUNMK3dBaDNBZUREck10VUU1M2w1cEJDenBRWDVvRDFzVHhIOXF2TktvS0M5Z0hXT2ZFTks1QU5FWC9VWGRvbmtJQTBIVVVpVkkwRDdnL2NvSGdNMGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg5NzkwCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41OF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTgKQnRUUXdNcTdWWGJ4bVZJakdkZmc3a0JkZWJqQmpmcWN6NmZoS1dQdTY5RTFXQVNMcTRkdjBVWjlpMmxEaEtucWdYVmQveFlvbHRoT0ZlQ2I0Q3UrRHc9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.58/zilongai-assistant_0.3.58_aarch64.app.tar.gz"
     }
   }
 }
