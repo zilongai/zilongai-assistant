@@ -1,11 +1,11 @@
 {
-  "version": "0.3.58",
-  "notes": "新增对话图片自动瘦身与出站 Gzip 压缩（多轮看图/改图自动保持清晰度与 Prompt Cache 命中，大幅降低触发 90M 请求上限的概率；可在「设置 → 本机代理」随时开关，生图与改图原件不受影响）；同步为改图上传增加 4K 原分辨率体积保护。",
-  "pub_date": "2026-12-04T13:09:50Z",
+  "version": "0.3.59",
+  "notes": "优化多轮看图与高分辨率改图请求体积，提升网络稳定性与工作区响应体验。",
+  "pub_date": "2026-12-05T06:30:42Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUNMK3dBaDNBZUREck10VUU1M2w1cEJDenBRWDVvRDFzVHhIOXF2TktvS0M5Z0hXT2ZFTks1QU5FWC9VWGRvbmtJQTBIVVVpVkkwRDdnL2NvSGdNMGdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzg5NzkwCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41OF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTgKQnRUUXdNcTdWWGJ4bVZJakdkZmc3a0JkZWJqQmpmcWN6NmZoS1dQdTY5RTFXQVNMcTRkdjBVWjlpMmxEaEtucWdYVmQveFlvbHRoT0ZlQ2I0Q3UrRHc9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.58/zilongai-assistant_0.3.58_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcURUY25Zbi8wWjdMb3J5Tnd2TER0Y3J2TGIzVjZuMEpqYkNwa0w2d0F2VnRhTHFTdjljNmVOUVl4TmlaUDlvUGhtQVljTTMzeFlab2F3d0g1d2hHemdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyMjQyCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41OV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTkKcXU4c0R0amtkQ28xRktGbm5RT2dPWWQzTnZSeVU2d3RjOHVUTGJOWnlBT0loaWgrUVRlOThNREtoSWEzZm80RUYwT3o0VXRNY1NEZHFXWmJaWUMwRHc9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.59/zilongai-assistant_0.3.59_aarch64.app.tar.gz"
     }
   }
 }
