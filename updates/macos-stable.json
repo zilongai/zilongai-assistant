@@ -1,11 +1,11 @@
 {
-  "version": "0.3.60",
-  "notes": "提升多线路兼容与配置同步稳定性，优化连接体验与基础细节。",
-  "pub_date": "2026-12-06T09:55:59Z",
+  "version": "0.3.61",
+  "notes": "精简模型显示名称，修复桌面客户端安装识别与连接体验。",
+  "pub_date": "2026-12-06T11:11:50Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUd0TTM5eUQram9ZVXJrNndMcjRTaE9JSmtxL2ZzUDd1NVlmQkN2ZmVibVk1cHl6bU9DK1pGTlR4bU8vNWRaSFQ0MEpTU3AwRGV1Y1JoS0Z5NzRudmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUwOTU5CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42MF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjAKOXZlMUtIMDdiQmFPREpwMEhScVhzSHlVOXNsN2NtdUd3ZHBKN2Q5ZHhBUXVRQ2FkRmpCTWtGdCtFVE90RFZQT05HdEgyVTJYYStaSnI4bmJ3aEU5QVE9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.60/zilongai-assistant_0.3.60_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUl3RGVjMUNjTW1wR05uQmYrZWZRbnhGNkYwWXdhTEFQaGM4NTFkWEVUVmlkMnNVNXRIQithcnI3Sm9PYTFTejNxVU9oWVQ5NHJoVUo5dFI1bzRjTEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU1NTEwCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42MV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjEKRGV2S3FuY2xTdEJVeHZPSmNiRGFKYkhrdkYveWprbFN5Qk0xbXRVb2FaN0ZBV3ZETzVnTFZ4Q0VzcEh3UU5jaGt3T1UySDlYUVBzSFpiK1c4c0FsREE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.61/zilongai-assistant_0.3.61_aarch64.app.tar.gz"
     }
   }
 }
