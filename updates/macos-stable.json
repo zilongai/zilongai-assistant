@@ -1,11 +1,11 @@
 {
-  "version": "0.3.59",
-  "notes": "优化多轮看图与高分辨率改图请求体积，提升网络稳定性与工作区响应体验。",
-  "pub_date": "2026-12-05T06:30:42Z",
+  "version": "0.3.60",
+  "notes": "提升多线路兼容与配置同步稳定性，优化连接体验与基础细节。",
+  "pub_date": "2026-12-06T09:55:59Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcURUY25Zbi8wWjdMb3J5Tnd2TER0Y3J2TGIzVjZuMEpqYkNwa0w2d0F2VnRhTHFTdjljNmVOUVl4TmlaUDlvUGhtQVljTTMzeFlab2F3d0g1d2hHemdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyMjQyCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy41OV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNTkKcXU4c0R0amtkQ28xRktGbm5RT2dPWWQzTnZSeVU2d3RjOHVUTGJOWnlBT0loaWgrUVRlOThNREtoSWEzZm80RUYwT3o0VXRNY1NEZHFXWmJaWUMwRHc9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.59/zilongai-assistant_0.3.59_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUd0TTM5eUQram9ZVXJrNndMcjRTaE9JSmtxL2ZzUDd1NVlmQkN2ZmVibVk1cHl6bU9DK1pGTlR4bU8vNWRaSFQ0MEpTU3AwRGV1Y1JoS0Z5NzRudmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUwOTU5CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42MF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjAKOXZlMUtIMDdiQmFPREpwMEhScVhzSHlVOXNsN2NtdUd3ZHBKN2Q5ZHhBUXVRQ2FkRmpCTWtGdCtFVE90RFZQT05HdEgyVTJYYStaSnI4bmJ3aEU5QVE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.60/zilongai-assistant_0.3.60_aarch64.app.tar.gz"
     }
   }
 }
