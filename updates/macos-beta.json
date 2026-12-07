@@ -1,11 +1,11 @@
 {
-  "version": "0.3.63",
-  "notes": "修复 Claude 福利线切换偶发卡死（404 误冻与 304 死锁），升级跨平台画布 MCP 与创作多协议模型热更新，并优化 4K 改图上传保真兜底。",
-  "pub_date": "2026-12-07T05:26:29Z",
+  "version": "0.3.64",
+  "notes": "修复自由画布多参考图与批量视频上传偶发繁忙报错（客户端智能压缩、二进制传输与串行重试）、重抽自动切换主图与候选图切换、后台自动抽尾帧及 Windows 路径规范化，并优化 canvas MCP 大图瘦身。",
+  "pub_date": "2026-12-07T07:15:15Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUczM085Wk5VUkdMaW9mcnRFQ0RiYlVXbjJUK0lNQWpQRGhZNzlPc2N3WnlOSFBTMVRibXpYMWJBQVQxWG8xU2hJekh4Smt5b2pzay9NeWo0QWpjRXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjIxMTg5CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42M19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjMKSXVEZDNTR3A3SkRmM3VGODJCSkFCcXpHVWNuMVpPT09lRSsvWVU2RjAxbkxwR0hualF0SS9abE4wSmdpT0tVeHFSSGJCeTR0S1dXMk1pK0hoRFV0REE9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.63/zilongai-assistant_0.3.63_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUphMDQrVzJaNWxoMUZwcWtXb3B3RFR4cGxaTUQwU2txQUlzYi8xbE1hdDhHVGMzeXFkbEM4cmw3dU9vcENycmlaeTdrbFBRZGtqb0VCUGpEczkrVmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3NzE1CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42NF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjQKTEpjTkVZUUpqUklTTkx4cTZhODlKaUcwM1hSbGRVc0hHbm9hZUJPeUpWMDBUeGJMVXU2RnRudkxDYnFuMjZhN3NDSDdYSnBUU212cDFPZDUyOHRFRFE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.64/zilongai-assistant_0.3.64_aarch64.app.tar.gz"
     }
   }
 }
