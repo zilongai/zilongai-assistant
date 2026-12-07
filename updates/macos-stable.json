@@ -1,11 +1,11 @@
 {
-  "version": "0.3.64",
-  "notes": "修复自由画布多参考图与批量视频上传偶发繁忙报错（客户端智能压缩、二进制传输与串行重试）、重抽自动切换主图与候选图切换、后台自动抽尾帧及 Windows 路径规范化，并优化 canvas MCP 大图瘦身。",
-  "pub_date": "2026-12-07T07:15:15Z",
+  "version": "0.3.65",
+  "notes": "修复 WorkBuddy 与 Claude 福利线模型目录不同步问题：接入前先按路线实时探测专属可用模型并严格隔离各线目录，彻底杜绝福利线出现不支持的 fable 系列模型，并补齐福利线下线自动清理与错误提示。",
+  "pub_date": "2026-12-07T10:43:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUphMDQrVzJaNWxoMUZwcWtXb3B3RFR4cGxaTUQwU2txQUlzYi8xbE1hdDhHVGMzeXFkbEM4cmw3dU9vcENycmlaeTdrbFBRZGtqb0VCUGpEczkrVmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3NzE1CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42NF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjQKTEpjTkVZUUpqUklTTkx4cTZhODlKaUcwM1hSbGRVc0hHbm9hZUJPeUpWMDBUeGJMVXU2RnRudkxDYnFuMjZhN3NDSDdYSnBUU212cDFPZDUyOHRFRFE9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.64/zilongai-assistant_0.3.64_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcU16MTYxeHNPUk5hQ3Jhcmt0S0tGT0pPZmFIKzhPTVZPUjVPSTBkdnUreFhxRUNJYmpMekZrVU82akdXOUt5VGlaSkpkT3RtbC9XbElXcDdDQ2J6TlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQwMjA5CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42NV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjUKc3pQbmJSdGlWN0JXWU1kelIxckpVZEkwZlB5R0pOUENRWXRScS8wbXZZQWlxMTF3RFdCYjlDenJNRW1hSnQ1cExub0xzRFdKWDBHZ2pZMS9FenlyQlE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.65/zilongai-assistant_0.3.65_aarch64.app.tar.gz"
     }
   }
 }
