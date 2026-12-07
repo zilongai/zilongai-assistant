@@ -1,11 +1,11 @@
 {
-  "version": "0.3.61",
-  "notes": "精简模型显示名称，修复桌面客户端安装识别与连接体验。",
-  "pub_date": "2026-12-06T11:11:50Z",
+  "version": "0.3.63",
+  "notes": "修复 Claude 福利线切换偶发卡死（404 误冻与 304 死锁），升级跨平台画布 MCP 与创作多协议模型热更新，并优化 4K 改图上传保真兜底。",
+  "pub_date": "2026-12-07T05:26:29Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUl3RGVjMUNjTW1wR05uQmYrZWZRbnhGNkYwWXdhTEFQaGM4NTFkWEVUVmlkMnNVNXRIQithcnI3Sm9PYTFTejNxVU9oWVQ5NHJoVUo5dFI1bzRjTEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU1NTEwCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42MV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjEKRGV2S3FuY2xTdEJVeHZPSmNiRGFKYkhrdkYveWprbFN5Qk0xbXRVb2FaN0ZBV3ZETzVnTFZ4Q0VzcEh3UU5jaGt3T1UySDlYUVBzSFpiK1c4c0FsREE9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.61/zilongai-assistant_0.3.61_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUczM085Wk5VUkdMaW9mcnRFQ0RiYlVXbjJUK0lNQWpQRGhZNzlPc2N3WnlOSFBTMVRibXpYMWJBQVQxWG8xU2hJekh4Smt5b2pzay9NeWo0QWpjRXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjIxMTg5CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42M19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjMKSXVEZDNTR3A3SkRmM3VGODJCSkFCcXpHVWNuMVpPT09lRSsvWVU2RjAxbkxwR0hualF0SS9abE4wSmdpT0tVeHFSSGJCeTR0S1dXMk1pK0hoRFV0REE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.63/zilongai-assistant_0.3.63_aarch64.app.tar.gz"
     }
   }
 }
