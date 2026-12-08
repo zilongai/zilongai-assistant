@@ -1,15 +1,15 @@
 {
-  "version": "0.3.65",
-  "notes": "\u4fee\u590d WorkBuddy \u4e0e Claude \u798f\u5229\u7ebf\u6a21\u578b\u76ee\u5f55\u4e0d\u540c\u6b65\u95ee\u9898\uff1a\u63a5\u5165\u524d\u5148\u6309\u8def\u7ebf\u5b9e\u65f6\u63a2\u6d4b\u4e13\u5c5e\u53ef\u7528\u6a21\u578b\u5e76\u4e25\u683c\u9694\u79bb\u5404\u7ebf\u76ee\u5f55\uff0c\u5f7b\u5e95\u675c\u7edd\u798f\u5229\u7ebf\u51fa\u73b0\u4e0d\u652f\u6301\u7684 fable \u7cfb\u5217\u6a21\u578b\uff0c\u5e76\u8865\u9f50\u798f\u5229\u7ebf\u4e0b\u7ebf\u81ea\u52a8\u6e05\u7406\u4e0e\u9519\u8bef\u63d0\u793a\u3002",
-  "pub_date": "2026-12-07T11:07:18.832321Z",
+  "version": "0.3.68",
+  "notes": "0.3.68\uff1aWorkBuddy \u63a5\u7ba1\u65b0\u589e\u4e13\u5c5e\u56fd\u6a21\u52a8\u6001\u901a\u9053\uff08\u652f\u6301 DeepSeek / GLM / Qwen \u7b49\u56fd\u6a21\u76f4\u8fde\u5e76\u6309\u4e0a\u6e38\u5b9e\u65f6\u540c\u6b65\u6a21\u578b\u5217\u8868\uff0c\u4e0d\u5f71\u54cd Claude Code / Codex \u4e3b\u7ebf\u8def\uff0c\u9632\u6a21\u578b\u91cd\u540d\u4e0e\u4e0b\u7ebf\u81ea\u52a8\u56de\u6536\uff09\uff1b\u5347\u7ea7\u521b\u4f5c\u6a21\u5757\u72ec\u7acb\u70ed\u66f4\u65b0\u5e95\u5ea7\uff08\u81ea\u52a8\u51b7\u5374\u7f29\u77ed\u81f3 10 \u5206\u949f\u3001\u652f\u6301\u8bbe\u7f6e\u9875\u624b\u52a8\u68c0\u67e5\u66f4\u65b0\u4e0e\u5b89\u5168\u4e00\u952e\u91cd\u8f7d\u3001\u5185\u7f6e\u6700\u65b0\u753b\u5e03\u521b\u4f5c\u6a21\u5757 44c987e-remote \u652f\u6301\u63d0\u793a\u8bcd\u6846\u653e\u5927\u7f16\u8f91\u4e0e\u63a7\u5236\u53f0\u653e\u5927/\u8fd8\u539f\uff09\u3002",
+  "pub_date": "2026-12-08T11:23:00.496010Z",
   "platforms": {
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUhGUStJYjB2eWdscmExM244dVdBWGg0WHBJRStaZmlROVJYcmV2MGVYZGI4b21lKzNjelJ6SUdybWdnRFhEdXg0OTJaZ3B3ZzZtTktPZjBVYUdiU1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQxNjM4CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42NV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy42NQpQeXFqOVFjY3Z4eVF3ZVVTY2lqQ2R4R25ORWhtN1luUzEvanZTTHVmTXRwMWJoU1NFbzZtUzNkY2h2OUVpVFA3VWVuNzN1clpSZTdhNVN3RXJ4cUFEZz09Cg==",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/linux-v0.3.65/zilongai-assistant_0.3.65_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcU1qdndxak5vVzV6TTNYR0x6TVNWMHpBSHUrRm9rdkVmV0JEYVZkL09ocFRQaFlYWTZlck1qY0ViS0VCMUdTaGEyYWNxeVc3eGRERWpTOUd2Yy80dXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI4OTc5CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42OF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMy42OAp4MEM0Y0o2b2U4emlvRWs1ZXVtZG5oN0FCOWJuUTFWTE5XeU5qemxuQnRFVmpZMWgwOWtDUlE1NnhZT01TZjREQ2Y3dTRDYmFNVHJZTFdLbDFOaHBCZz09Cg==",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/linux-v0.3.68/zilongai-assistant_0.3.68_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcU9VZmkyeTdvejlUWElDc3YzVWFhWlExSmY5SWo0ZW1jY3EwSCtqMzY4a1RLMTUxSGhyZDdxc09ieTVUNW1oNE1qVzEvQ3VkU0F4RUFhaUZDRVdab1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQxNjM4CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42NV9hbWQ2NC5kZWIJdmVyc2lvbjowLjMuNjUKQUJoaHgyUnlIdmpDdHBxRmlwSlJudlRGelErWWJQaUhweDV1Z0N5UlNvZ3FLVDh0Y0VHZS9BSHdYWDBTUlNEYjkwekRzbEJLektnd0lqVE5wcWwwQXc9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/linux-v0.3.65/zilongai-assistant_0.3.65_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcU1DVGxuZ0RmWjVuR2VVSHp4WW83VVQ4THg5Vm42NitBYVJ4eENPS1dVZjZjN0VScW9qTDZJWWJtWHEyWmhuZXJIZzZ1QkdxcDlBYnJxaVFKUjdlWGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI4OTgwCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42OF9hbWQ2NC5kZWIJdmVyc2lvbjowLjMuNjgKUnhmZzlnYjV3V3hHL1BIeGFMTVNRV2s0UUtySEthQThvME0rM05RVDdvRUZ5SE4xZE4rVFZSUXJpSk5FbXdFL1lYL1RaWG5hVWY2ZUNscjBEN2NiQkE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/linux-v0.3.68/zilongai-assistant_0.3.68_amd64.deb"
     }
   }
 }
