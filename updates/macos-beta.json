@@ -1,11 +1,11 @@
 {
-  "version": "0.3.68",
-  "notes": "0.3.68：WorkBuddy 接管新增专属国模动态通道（支持 DeepSeek / GLM / Qwen 等国模直连并按上游实时同步模型列表，不影响 Claude Code / Codex 主线路，防模型重名与下线自动回收）；升级创作模块独立热更新底座（自动冷却缩短至 10 分钟、支持设置页手动检查更新与安全一键重载、内置最新画布创作模块 44c987e-remote 支持提示词框放大编辑与控制台放大/还原）。",
-  "pub_date": "2026-12-08T11:08:47Z",
+  "version": "0.3.69",
+  "notes": "WorkBuddy 模型新增思考强度档位选择，并自动过滤生图、语音与嵌入等非对话模型。",
+  "pub_date": "2026-12-08T12:34:56Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUhVMDk3OVl2UURYOHdHU1A4Q1VlcjFISkhJVitNQUdCSG4rT01zTHhySTBUTFc5bmVPSC9ZQ0dWcy8wWDZpeSsrN3BmVk4rTktMbGNDanNLblpBdkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI4MTI3CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42OF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjgKUG1KRXR6eE9uQ0NzbEx0L0tBVm8wUGJ3dFBlOFdxSlhvWjZraXhDZDZ4TThQY01zbEYydVMxT2F6d1MxdmQrcFdMazZoblhJZXhQMVNOZ2NWZnRLQXc9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.68/zilongai-assistant_0.3.68_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUNQTFhNd1VhT25FenkzbTZzaUswb3dnVklvZXpJYkR3RW1KN1UvMkczUGIwMWFpQWV3ajRFaG5aQzByQThnWmJXeWR0aFF1V3UzNk9nWk80TU0xUGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMzMjk2CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42OV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjkKeEVhODN0V0xuaTFSb3o5cW9sRVduMTJqU1JTa0tjRFZTNnp1VG95TzcxblRFOUNmUDArQ3I4K0ZYN3IrWjJlSDhvYWgzVnpjZm5NL3lIOXZqSW43QUE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.69/zilongai-assistant_0.3.69_aarch64.app.tar.gz"
     }
   }
 }
