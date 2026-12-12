@@ -1,11 +1,11 @@
 {
-  "version": "0.3.69",
-  "notes": "WorkBuddy 模型新增思考强度档位选择，并自动过滤生图、语音与嵌入等非对话模型。",
-  "pub_date": "2026-12-08T12:34:56Z",
+  "version": "0.3.71",
+  "notes": "Codex 模型菜单改为跟随服务器热更新（拉不到时用上次成功的目录或内置名单，不会空菜单），含 gpt-6.3-astra；创作画布参考音视频磁盘流式直传。",
+  "pub_date": "2026-12-12T06:06:06Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUNQTFhNd1VhT25FenkzbTZzaUswb3dnVklvZXpJYkR3RW1KN1UvMkczUGIwMWFpQWV3ajRFaG5aQzByQThnWmJXeWR0aFF1V3UzNk9nWk80TU0xUGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMzMjk2CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy42OV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNjkKeEVhODN0V0xuaTFSb3o5cW9sRVduMTJqU1JTa0tjRFZTNnp1VG95TzcxblRFOUNmUDArQ3I4K0ZYN3IrWjJlSDhvYWgzVnpjZm5NL3lIOXZqSW43QUE9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.69/zilongai-assistant_0.3.69_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcU9Bdmh6NkwrMzNielhHbHl0Z2tNOTdRNzlUUE5JamIvdGpzUEV3eDZvc3BPaitnNXlRQ3Vta3JreHkycWpnc0Mva2I1aisweFhPVXpNUHZIc1NiUkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU1NTY2CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy43MV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzEKNDN0Uk5ieUVBb0YyV3lwWjZDSk80cTNRbkt5WEZ3RlEzZm4zTzlGQ2lWbldOeUYvcTRlOFE4ZUNCM0d6OU5DZC9TRDVuUko2SUNzM05vYlh2YkdIQ1E9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.71/zilongai-assistant_0.3.71_aarch64.app.tar.gz"
     }
   }
 }
