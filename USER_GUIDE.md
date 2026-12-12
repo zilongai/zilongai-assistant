@@ -1,20 +1,20 @@
 # ZilongAI Assistant: User Guide
 
-Version 0.3.47 for Windows, Apple silicon Mac and Linux x64. Each platform receives signed updates.
+For Windows, Apple silicon Mac and Linux x64. Each platform receives signed updates.
 
 ## Linux x64 quick start
 
-On Ubuntu desktop (22.04 or compatible), download the [deb package](https://github.com/zilongai/zilongai-assistant/releases/download/linux-v0.3.47/zilongai-assistant_0.3.47_amd64.deb) or [AppImage](https://github.com/zilongai/zilongai-assistant/releases/download/linux-v0.3.47/zilongai-assistant_0.3.47_amd64.AppImage).
+On Ubuntu desktop (22.04 or compatible), open the [latest Linux release](https://github.com/zilongai/zilongai-assistant/releases?q=Linux+x64&expanded=true) at the top and download the `.deb` package or the `.AppImage`.
 
 - Install the deb using the system software installer. Installation and deb updates require system approval.
 - For AppImage, allow execution in the file properties, then open it. Keep it in a writable folder for application updates. A system without FUSE can use the runtime's `--appimage-extract-and-run` option.
 - Unlock your system keyring if asked. Enter your Assistant card code, then install or take over Claude Code and Codex CLI from the home screen. The Linux edition integrates the command-line tools.
 - Use **Check for updates → Restart to update** for signed updates. Close the assistant using **Quit and restore settings** when finished; closing the window keeps it running.
-- Checksums and signatures are on the [Linux release page](https://github.com/zilongai/zilongai-assistant/releases/tag/linux-v0.3.47).
+- Checksums and signatures are on the [latest Linux release page](https://github.com/zilongai/zilongai-assistant/releases?q=Linux+x64&expanded=true).
 
 ## Before you start
 
-- A 64-bit Windows 10 or 11 PC, or an Apple silicon Mac. [Download the Mac 0.3.47 DMG](https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.47/zilongai-assistant_0.3.47_aarch64.dmg). Mac 0.3.40 and later support **Check for updates → Restart to update** in the assistant. Mac 0.3.39 and earlier require one initial installation of this DMG: quit the assistant, open the DMG, replace the app in Applications, then reopen it. Allow Keychain access when requested; you can retry if cancelled without activating a new account. Intel Macs are not supported.
+- A 64-bit Windows 10 or 11 PC, or an Apple silicon Mac. [Download the latest Mac DMG](https://github.com/zilongai/zilongai-assistant/releases?q=Apple+silicon+Mac&expanded=true) from the newest Mac release at the top. Mac 0.3.40 and later support **Check for updates → Restart to update** in the assistant. Mac 0.3.39 and earlier require one initial installation of the latest DMG: quit the assistant, open the DMG, replace the app in Applications, then reopen it. Allow Keychain access when requested; you can retry if cancelled without activating a new account. Intel Macs are not supported.
 - Claude Code and Codex are optional. If you already have them (command line, VS Code extension or desktop app), you can enable takeover manually. If not, install them from the assistant after activation.
 - A ZilongAI Assistant card code. Other card codes cannot be used for activation.
 
@@ -43,7 +43,7 @@ On Ubuntu desktop (22.04 or compatible), download the [deb package](https://gith
 
 ## Step 3: Connect Claude Code and Codex
 
-In 0.3.47, every assistant launch or upgrade starts with both tools off. Signing in or installing a tool does not enable takeover. Turn on each tool explicitly. Turning it off blocks new requests immediately; restart the tool to use its original settings. Configuration restoration failures are reported.
+Since 0.3.47, every assistant launch or upgrade starts with both tools off. Signing in or installing a tool does not enable takeover. Turn on each tool explicitly. Turning it off blocks new requests immediately; restart the tool to use its original settings. Configuration restoration failures are reported.
 
 From 0.3.47, model lists follow the server automatically. After this first upgrade, finish any active task, apply takeover again, and restart the tool once. Claude Code checks the list every minute; Codex uses its native refresh about every 4.5 minutes. Your current conversation and selected model stay unchanged. The Claude desktop app obtains the new directory on its next normal startup.
 
