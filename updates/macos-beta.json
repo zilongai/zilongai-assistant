@@ -1,11 +1,11 @@
 {
-  "version": "0.3.71",
-  "notes": "Codex 模型菜单改为跟随服务器热更新（拉不到时用上次成功的目录或内置名单，不会空菜单），含 gpt-6.3-astra；创作画布参考音视频磁盘流式直传。",
-  "pub_date": "2026-12-12T06:06:06Z",
+  "version": "0.3.72",
+  "notes": "「琉璃极光」新外观与重要提醒弹窗；福利线路改为按官方 API（USD）正价折扣展示；修复设置读取重置与关闭知识库残留记忆提示；创作画布支持文件拖放并内嵌最新音频上传版。",
+  "pub_date": "2026-12-13T08:00:37Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcU9Bdmh6NkwrMzNielhHbHl0Z2tNOTdRNzlUUE5JamIvdGpzUEV3eDZvc3BPaitnNXlRQ3Vta3JreHkycWpnc0Mva2I1aisweFhPVXpNUHZIc1NiUkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU1NTY2CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy43MV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzEKNDN0Uk5ieUVBb0YyV3lwWjZDSk80cTNRbkt5WEZ3RlEzZm4zTzlGQ2lWbldOeUYvcTRlOFE4ZUNCM0d6OU5DZC9TRDVuUko2SUNzM05vYlh2YkdIQ1E9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.71/zilongai-assistant_0.3.71_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUxNd0NNYUdCKzVpRGFoaHFpUXBUQTIzdDZBaVNPdjg1bzczcjBiUUlYS0l6SVJzRzBTckJSeE16QkJRTlFYWGRySTFrZWNHVk5FeE9xYmFPQXdrcFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ4ODM3CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy43Ml9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzIKbDlVTDFPODlPbm5jNEs4TGpSbUF4Rnd1YU5LUnJ5THF3dzRocGl1bytuYlBZSnFra2pIUnZkMksrSDhVM1RrcjhrS3BaMk9xODlna0Y2NkxUR1lnREE9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.72/zilongai-assistant_0.3.72_aarch64.app.tar.gz"
     }
   }
 }
