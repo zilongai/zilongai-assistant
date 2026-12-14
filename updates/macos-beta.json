@@ -1,11 +1,11 @@
 {
-  "version": "0.3.72",
-  "notes": "「琉璃极光」新外观与重要提醒弹窗；福利线路改为按官方 API（USD）正价折扣展示；修复设置读取重置与关闭知识库残留记忆提示；创作画布支持文件拖放并内嵌最新音频上传版。",
-  "pub_date": "2026-12-13T08:00:37Z",
+  "version": "0.3.73",
+  "notes": "支持从服务端热读 MCP 并发与 24 小时额度限制；修复创作模块后台热更与开窗交错时旧版本缓存误命中；内嵌最新创作模块（含琉璃极光主题与画布动态并发）。",
+  "pub_date": "2026-12-13T15:56:34Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUxNd0NNYUdCKzVpRGFoaHFpUXBUQTIzdDZBaVNPdjg1bzczcjBiUUlYS0l6SVJzRzBTckJSeE16QkJRTlFYWGRySTFrZWNHVk5FeE9xYmFPQXdrcFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTQ4ODM3CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy43Ml9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzIKbDlVTDFPODlPbm5jNEs4TGpSbUF4Rnd1YU5LUnJ5THF3dzRocGl1bytuYlBZSnFra2pIUnZkMksrSDhVM1RrcjhrS3BaMk9xODlna0Y2NkxUR1lnREE9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.72/zilongai-assistant_0.3.72_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUhNVXRDTFVaa3FDaWNOMmtXd3VzaWRsVmJFWUdMMzVxUnVnbW8wVGt3NjlnWlJUWUpkdGVzZXhYQ1dZK2lwOTYxc0tFL3UwVFBaQnZOZHRpOUJaQ3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc3Mzk0CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy43M19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzMKZDRlcTJwOWNLWnI5dWJOd2xsd0FjSTVvaUlKdVhrUEcxUm1iTW5sNTQyczB2WlVpQnBZdS9renhoNlVWaFN6cWMwVThDNUZHOWNGQ0RoSTdFcXBkQXc9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.73/zilongai-assistant_0.3.73_aarch64.app.tar.gz"
     }
   }
 }
