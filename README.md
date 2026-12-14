@@ -4,6 +4,10 @@
 
 Connects Claude Code and Codex on your PC to ZilongAI in one click. No sign-up and no email: enter a card code and start.
 
+> **地区限制与使用条款 / Geographic Restriction & Terms of Service**  
+> 本服务**不面向中国大陆地区提供**（不含香港、澳门及台湾地区）。使用本软件前请阅读并同意 [《子龙AI 使用条款 / Terms of Service》](TERMS.md)。  
+> This service is **not available in Mainland China** (excluding Hong Kong SAR, Macao SAR, and Taiwan). Please review and accept the [Terms of Service](TERMS.md) before using this software.
+
 ## 下载安装
 
 **自 0.3.47 起，接管改为手动开启。每次打开或升级助手后，Claude Code 和 Codex 默认都不接管；请在首页分别开启需要的工具。关闭某个工具后立即停止转发其新请求，恢复配置失败会明确提示。要使用原线路，请关闭接管后重启该工具。模型列表自动更新继续保留。**
@@ -14,9 +18,9 @@ Connects Claude Code and Codex on your PC to ZilongAI in one click. No sign-up a
 
 **Linux x64 版（Ubuntu 桌面）：[下载最新版](https://github.com/zilongai/zilongai-assistant/releases?q=Linux+x64&expanded=true)**：在最上面的 Linux 版本里选 `.deb` 或 `.AppImage`。deb 可用系统软件安装器安装；AppImage 在文件属性中允许作为程序执行后打开。支持 Claude Code、Codex 命令行版、知识库和签名更新。首次使用请让系统密码库解锁；deb 更新需要系统安装授权。
 
-**打不开 GitHub**（例如在中国大陆）时，请联系向您提供卡密的代理或客服获取下载方式。
+**如果无法直接打开 GitHub**，请联系向您提供卡密的代理或客服获取备用下载方式。
 
-1. 准备一台 Windows 10 / 11（64 位）电脑，Apple 芯片 Mac 使用上方的 Mac 安装包；不支持 Intel Mac。Claude Code、Codex 没装也可以，开通后在助手里一键安装。Codex 命令行版在官方下载不了时，会自动改从国内镜像下载同一份官方程序并核对校验值；Windows 上的 Codex 客户端只能从微软商店装，商店装不上可以改用命令行版。
+1. 准备一台 Windows 10 / 11（64 位）电脑，Apple 芯片 Mac 使用上方的 Mac 安装包；不支持 Intel Mac。Claude Code、Codex 没装也可以，开通后在助手里一键安装。Codex 命令行版在官方源不可用时，会自动改从备用镜像下载同一份官方程序并核对校验值；Windows 上的 Codex 客户端只能从微软商店装，商店装不上可以改用命令行版。
 2. 下载安装包。浏览器如提示「不常下载」，选择「保留」。
 3. 运行安装包。如出现「Windows 已保护你的电脑」，点击「更多信息」，再点击「仍要运行」。安装包尚未购买代码签名证书；请只从可信的下载链接获取。软件安装在当前用户目录，不需要管理员权限。
 4. 打开「子龙AI 助手」，粘贴卡密，点击「开通」，并记下账户号：换电脑时要用它和卡密一起找回账户。开通需要「子龙AI 助手专用」卡密，其他卡密不能用来开通。
@@ -44,9 +48,9 @@ Mac 可在终端运行 `shasum -a 256 ~/Downloads/zilongai-assistant_*_aarch64.d
 
 **Linux x64 (Ubuntu desktop): [Download the latest version](https://github.com/zilongai/zilongai-assistant/releases?q=Linux+x64&expanded=true)**: pick the `.deb` or `.AppImage` from the newest Linux release at the top. Install the deb with your system software installer, or allow the AppImage to run as a program in its file properties. Includes Claude Code and Codex CLI integration, the knowledge base and signed updates. Unlock the system keyring when requested; deb updates need system installation approval.
 
-**If GitHub does not open** (for example in mainland China), contact your reseller or support for a way to download it.
+**If GitHub is unreachable on your network**, contact your reseller or support for an alternative download method.
 
-1. Use a 64-bit Windows 10 or 11 PC, or download the Mac package above for an Apple silicon Mac. Intel Macs are not supported. You do not need Claude Code or Codex installed already: after activation, the assistant can install them in one click. If the official Codex CLI download is unavailable, the assistant downloads the same official program from a mirror in China and verifies its checksum. On Windows, the Codex app comes only from the Microsoft Store; if the Store cannot install it, you can use the command-line version instead.
+1. Use a 64-bit Windows 10 or 11 PC, or download the Mac package above for an Apple silicon Mac. Intel Macs are not supported. You do not need Claude Code or Codex installed already: after activation, the assistant can install them in one click. If the official Codex CLI download is unavailable, the assistant falls back to a checksum-verified mirror of the same official package. On Windows, the Codex app comes only from the Microsoft Store; if the Store cannot install it, you can use the command-line version instead.
 2. Download the installer. If the browser says it is not commonly downloaded, choose **Keep**.
 3. Run the installer. If Windows displays **Windows protected your PC**, choose **More info**, then **Run anyway**. The installer does not yet have a purchased code-signing certificate; use only a trusted download link. It installs in your user directory and does not require administrator privileges.
 4. Open ZilongAI Assistant, paste your card code and choose **Activate**. Write down your account number: you need it with a card code to restore your account on a new computer. Activation requires a ZilongAI Assistant card code; other card codes cannot be used.
@@ -62,8 +66,8 @@ Windows checksums are in `SHA256SUMS.txt`; Mac checksums are in `SHA256SUMS-macO
 
 请联系向您提供卡密的代理或客服。 / Please contact your reseller or support.
 
-## 声明 / Notice
+## 声明与条款 / Notice & Terms
 
-本软件为闭源软件，本仓库只提供安装包及发布相关文件。保留所有权利。子龙AI 与 Anthropic、OpenAI 均无关联。
+本软件为闭源软件，本仓库只提供安装包及发布相关文件。保留所有权利。子龙AI 与 Anthropic、OpenAI 均无关联。本服务不面向中国大陆地区提供，完整约定见 [使用条款 (TERMS.md)](TERMS.md)。
 
-This software is closed source. This repository provides installers and release-related files only. All rights reserved. ZilongAI is not affiliated with Anthropic or OpenAI.
+This software is closed source. This repository provides installers and release-related files only. All rights reserved. ZilongAI is not affiliated with Anthropic or OpenAI. This service is not available in Mainland China; see the [Terms of Service (TERMS.md)](TERMS.md).

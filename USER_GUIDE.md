@@ -22,7 +22,7 @@ On Ubuntu desktop (22.04 or compatible), open the [latest Linux release](https:/
 
 1. Download the Windows installer: https://github.com/zilongai/zilongai-assistant/releases/latest/download/zilongai-assistant_x64-setup.exe
 
-   It is always the latest version. If a friend wants it too, just send this link; there is no zip file to pass around. If GitHub does not open (for example in mainland China), contact the seller of your card.
+   It is always the latest version. If a friend wants it too, just send this link; there is no zip file to pass around. If GitHub is unreachable on your network, contact the seller of your card.
 
    To verify the installer, compare it with the SHA-256 in https://github.com/zilongai/zilongai-assistant/releases/latest/download/SHA256SUMS.txt
 2. If your browser says the file is not commonly downloaded, choose **Keep**.
@@ -52,8 +52,8 @@ From 0.3.47, model lists follow the server automatically. After this first upgra
 3. If something is not installed, install it from the assistant:
    - Choose **Install app** for a desktop app or **Install CLI** for a command-line version. After you confirm, the button shows download and install progress. When it finishes, you are told what to click next, then manually enable takeover if you want to use ZilongAI.
    - This is the official software, downloaded from the official source and checked. It goes in your user folder with no administrator rights. It updates itself, and quitting or uninstalling the assistant does not remove it.
-   - The Codex app (listed as ChatGPT in the Microsoft Store) comes only from the Microsoft Store. The assistant installs it for you. If it cannot, the Store page opens: choose **Get**, then come back and choose **Open app**. If the Store does not work either (for example in mainland China), choose **Install CLI** to use the command-line version instead.
-   - If the official Codex CLI download is unavailable (for example in mainland China), the assistant automatically downloads the same official program from a mirror in China and verifies its checksum. You do not need to do anything.
+   - The Codex app (listed as ChatGPT in the Microsoft Store) comes only from the Microsoft Store. The assistant installs it for you. If it cannot, the Store page opens: choose **Get**, then come back and choose **Open app**. If the Store cannot install it, choose **Install CLI** to use the command-line version instead.
+   - If the official Codex CLI download is unavailable, the assistant automatically falls back to a checksum-verified mirror of the same official package. You do not need to do anything.
 4. Programs that were open before takeover must restart to use ZilongAI, which stops anything they are running:
    - Codex and Claude apps restart automatically and keep your conversations. If one could not restart, the **Overview** page tells you: choose **Restart app**.
    - Terminal windows: choose **Restart terminals**. They reopen in the same folders and continue the last conversation.
@@ -77,7 +77,7 @@ From 0.3.47, model lists follow the server automatically. After this first upgra
 2. It usually takes one to a few minutes. Songs are saved as `.m4a` files in the `outputs` folder of your current project. The reply tells you where they are and how many points they used.
 3. Each song costs 100 points, and one request usually makes two songs, so 200 points. 200 points are held when it starts. If only one song is delivered, 100 come back. If it fails, all of them come back.
 4. Music needs a regular card; test cards cannot make music. It works as soon as you redeem a regular card.
-5. Each account can make 1 at a time and up to 5 a day. The day changes at midnight China time, and fully refunded tasks do not count.
+5. Each account can make 1 at a time and up to 5 a day. The day resets at 00:00 UTC+8, and fully refunded tasks do not count.
 6. Music needs the assistant running. When you quit the assistant, this feature goes away.
 
 ## Knowledge base and Obsidian (0.3.39 and later)
@@ -116,19 +116,22 @@ The assistant checks for a new version when it opens and every 6 hours after tha
 
 Uninstall ZilongAI Assistant from **Settings** > **Apps** in Windows. Claude Code and Codex go back to their previous settings automatically.
 
-## Usage rules
+## Usage rules & Terms of Service
+
+This service is **not available in Mainland China** (excluding Hong Kong SAR, Macao SAR, and Taiwan). Full binding terms are published in [TERMS.md](TERMS.md).
 
 The following are prohibited:
 
+- Using the service from Mainland China or other restricted jurisdictions, or circumventing geographic restrictions.
 - Distillation: collecting model outputs in bulk to train or fine-tune other models.
 - Jailbreaking: using prompts or other means to bypass a model's safety limits.
 - Anything else that breaks the model providers' usage policies.
 
-Accounts found doing this are permanently banned and points are not refunded. Continuing to use the service means you accept these rules.
+Accounts found breaking these rules are permanently banned and points are not refunded. All users must read and accept the [Terms of Service](TERMS.md).
 
 ## Refunds
 
-Contact the seller of your card. Points are not refunded on accounts banned for breaking the usage rules.
+Contact the seller of your card or reach out via in-app support for manual review. Points are not refunded on accounts banned for breaking prohibited-use rules.
 
 ## Troubleshooting
 
@@ -144,7 +147,7 @@ Contact the seller of your card. Points are not refunded on accounts banned for 
 | Codex shows `502 Bad Gateway: Unknown error` at address 127.0.0.1 | A proxy, VPN or antivirus HTTPS scan on your PC is usually in the way. Turn it off, then choose **Restart app**. If you cannot turn it off, contact support. |
 | You used cc-switch or a similar tool to point Codex or Claude Code elsewhere (such as DeepSeek), and there is no model list after takeover | The assistant removes the model list and model names those tools left behind and restarts the app automatically. If it still looks wrong, choose **Restart app** on the **Overview** page or quit the app fully and reopen it. If those tools are still running, quit them first. |
 | Claude Code or Codex is not using ZilongAI | If the **Overview** page shows a notice, choose **Restart app** or **Restart terminals**, or close and reopen the program yourself. Then choose **Run checkup**. If it warns about conflicting environment variables, remove or comment them out as it says and reopen your terminal. |
-| Download failed, or The official download was refused, during a one-click install | Check your network, turn off your proxy or switch nodes, and try again. For a desktop app, you can also choose **Open download page** and install it yourself. In mainland China, the Codex CLI switches to a mirror in China automatically; Claude Code and the Claude app may not download, so contact support. |
+| Download failed, or The official download was refused, during a one-click install | Check your network, turn off your proxy or switch nodes, and try again. For a desktop app, you can also choose **Open download page** and install it yourself. If the official Codex CLI source is unavailable, the installer automatically tries a checksum-verified mirror; if downloads still fail, contact support. |
 | One-click install opened the Microsoft Store | The Codex app is only in the Microsoft Store, listed as ChatGPT. Choose **Get**, then come back and choose **Open app**. If the Store cannot install it, choose **Install CLI** to use the command-line version instead. |
 | It says installed, but the assistant still shows it as missing | Open that app once from the Start menu, or quit and reopen the assistant. |
 | Image generation says `ZilongAI Assistant is not running` | Open the assistant and try again. If it is already open, quit and reopen it. |
@@ -152,7 +155,7 @@ Contact the seller of your card. Points are not refunded on accounts banned for 
 | You ask for an image and it says it needs an OpenAI key, has no image tool, or cannot switch because of a rule | Start a new conversation and ask again, because older conversations cannot see the new image settings. If it still happens, restart the app or terminal window from the assistant. |
 | You ask for a song and it says it only has the image tool, or no music tool | This conversation was opened before the update. Close it and start a new one. If that does not help, quit and reopen the assistant. |
 | It says a song is already being made | Each account can make 1 at a time. Wait for it to finish before starting the next one. |
-| It says you have used today's songs | The limit is 5 a day. Try again after midnight China time. |
+| It says you have used today's songs | The limit is 5 a day. Try again after 00:00 UTC+8. |
 | It says music needs a regular card | Test cards cannot make music. It works as soon as you redeem a regular card. |
 | A song will not open or has no sound | The file is an `.m4a` using the Opus codec, which a few older players do not support. Try VLC. |
 | Your points expired | Top up during the 7-day freeze and all your points come back. |
