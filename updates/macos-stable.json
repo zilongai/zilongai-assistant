@@ -1,11 +1,11 @@
 {
-  "version": "0.3.73",
-  "notes": "支持从服务端热读 MCP 并发与 24 小时额度限制；修复创作模块后台热更与开窗交错时旧版本缓存误命中；内嵌最新创作模块（含琉璃极光主题与画布动态并发）。",
-  "pub_date": "2026-12-13T15:56:34Z",
+  "version": "0.3.74",
+  "notes": "新增子龙AI 使用条款（2026-12-v1）首次开通勾选与老用户阅读签署留证；新增纯净玻璃（Clear）外观并适配全主题条款弹窗；内嵌最新创作模块（a830a65-remote）。",
+  "pub_date": "2026-12-14T07:34:45Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUhNVXRDTFVaa3FDaWNOMmtXd3VzaWRsVmJFWUdMMzVxUnVnbW8wVGt3NjlnWlJUWUpkdGVzZXhYQ1dZK2lwOTYxc0tFL3UwVFBaQnZOZHRpOUJaQ3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc3Mzk0CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy43M19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzMKZDRlcTJwOWNLWnI5dWJOd2xsd0FjSTVvaUlKdVhrUEcxUm1iTW5sNTQyczB2WlVpQnBZdS9renhoNlVWaFN6cWMwVThDNUZHOWNGQ0RoSTdFcXBkQXc9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.73/zilongai-assistant_0.3.73_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUg4WENlQVhhMkNFalpUeFY0c3NYTW5qandzNFI3YmdJQVRObExRRnk5WitnZFFwR3djZkRGdGcvS2doSWRLRVg0bDFOZkp5Ukcxenp0bkVXeHRwcXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjMzNjg1CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy43NF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzQKcXpJSDZNT2dmeVBRU1JUVjBpdzJwQzJjL3pVUGdEVXV5NnRBa0wrK2lZbjNCekpLTGZaRkV1WlArTFdFQlRoVTliVmF4SzRHcjRPQTNMUmFEVWh0Qmc9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.74/zilongai-assistant_0.3.74_aarch64.app.tar.gz"
     }
   }
 }
