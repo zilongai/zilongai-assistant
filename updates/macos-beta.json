@@ -1,11 +1,11 @@
 {
-  "version": "0.3.76",
-  "notes": "新增「淡雾远山」零售玻璃皮肤并设为默认（保留极光、暮霞、纯净与经典外观）；优化 Windows 端创作画布大图原始字节落盘、消息图片内存释放、异步缩略图及窗口缓存隔离；内嵌最新创作模块（042775b-remote）。",
-  "pub_date": "2026-12-14T14:10:26Z",
+  "version": "0.3.77",
+  "notes": "加固中途切换网络、系统代理启停/切端口与休眠唤醒后的出站连接池热切换与 503 自动恢复，新增非特权回环代理体检；合入 Codex ultra 推理档位/multi_agent 透传与 Claude Desktop 重启过期横幅修复；内嵌最新创作模块（d36aec8-remote）。",
+  "pub_date": "2026-12-16T16:15:57Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUdWTW1iTk14UDE3cjMyMmZKM1h3VnFwbkd2NlFyQ1djZ1E1dEpTWTJlSVhNSGVZMWgyS1hFcVdGTy9xNVZvU0RUQmEvZnBBd2VNT1k2ditmVmxBb1FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjU3NDI2CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy43Nl9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzYKNnh0RURzRWtuY3NxcTN1azUyU2ZIeWFibVdTTEVRUEk0SXpYajQvLzVEMTJxQlFzc3hPbUtzd0RjSzRRVGRjTkgvS0tsSm1ZVjE5MDJaaGYvcWRoQVE9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.76/zilongai-assistant_0.3.76_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUpSMS85QTJxenltbk5mcXo4UFFObmZVeUY2SGhZZWNKdGNGeE85bUh5QmFqdldyRTJoKzNjUjB0bWtMRzJpNEsvVmRBdmM1WUJsa2tYMHFKZ1AyWmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM3NzU3CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy43N19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzcKaktaMW9XVUlVcldOYnVVa2xjOEd0K0h5c1NuNUZrdjJzMDlLb2lNVWxoT05taGtlZEN3eVRyV28yeDROb1lYMVlVc2g3UUZPYmtKbVl3WHNkMDljQ3c9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.77/zilongai-assistant_0.3.77_aarch64.app.tar.gz"
     }
   }
 }
