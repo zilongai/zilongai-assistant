@@ -1,11 +1,11 @@
 {
-  "version": "0.3.77",
-  "notes": "加固中途切换网络、系统代理启停/切端口与休眠唤醒后的出站连接池热切换与 503 自动恢复，新增非特权回环代理体检；合入 Codex ultra 推理档位/multi_agent 透传与 Claude Desktop 重启过期横幅修复；内嵌最新创作模块（d36aec8-remote）。",
-  "pub_date": "2026-12-16T16:15:57Z",
+  "version": "0.3.78",
+  "notes": "修复创作入口打开/重载与目录拉取错误被吞及异常误收回权限，加固创作模块逐文件完整性与路径安全校验，诊断信息新增脱敏创作状态；自动检查更新间隔缩短至 30 分钟；内嵌最新创作模块（d36aec8-remote）。",
+  "pub_date": "2026-12-18T04:42:11Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUpSMS85QTJxenltbk5mcXo4UFFObmZVeUY2SGhZZWNKdGNGeE85bUh5QmFqdldyRTJoKzNjUjB0bWtMRzJpNEsvVmRBdmM1WUJsa2tYMHFKZ1AyWmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDM3NzU3CWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy43N19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzcKaktaMW9XVUlVcldOYnVVa2xjOEd0K0h5c1NuNUZrdjJzMDlLb2lNVWxoT05taGtlZEN3eVRyV28yeDROb1lYMVlVc2g3UUZPYmtKbVl3WHNkMDljQ3c9PQo=",
-      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.77/zilongai-assistant_0.3.77_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdjVBbndMM09XcUlINXh1SHFoUVBGM2JsaVAyamM0NnVwUC9yRmFMZ0xKTG5vMUg3cVY2RDAxc3dZeVkvNjducFdGdnJDZUFhazJEc3pUY1QyVG1QRFh6OFdkeXY5ZkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY4OTMxCWZpbGU6emlsb25nYWktYXNzaXN0YW50XzAuMy43OF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjMuNzgKNm9iV1dzTHJ0dDZtT3BiT0hoZzhHbDV0dDJqZUhwUm5BZkRTUWpQT2xTTGs4SEQ2bmxsQmo0QnhNeFlVMzI4WVBJdzZUM2xNQmN6bEhoK0tvWHJZQnc9PQo=",
+      "url": "https://github.com/zilongai/zilongai-assistant/releases/download/mac-v0.3.78/zilongai-assistant_0.3.78_aarch64.app.tar.gz"
     }
   }
 }
